@@ -34,4 +34,6 @@
 	path = .gitconfig-personal
 [IncludeIf "gitdir:~/Workspace/UdS/"]
 	path = .gitconfig-uds
+[credential]
+	helper = /usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret
 # vim:filetype=gitconfig
