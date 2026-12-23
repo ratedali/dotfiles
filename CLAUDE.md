@@ -4,7 +4,14 @@ Personal dotfiles. This is the `windows` branch.
 
 ## Branches
 
-Each branch is a separate setup for one platform: `windows`, `wsl`, `chromeos`, and `master` (Linux desktop). They hold different files, so don't merge one into another. To share a change, port it by hand or cherry-pick it.
+Each branch is the setup for one platform:
+
+- `master`: Arch Linux desktop.
+- `chromeos`: `master` plus small changes for ChromeOS.
+- `wsl`: started from `master`; desktop files removed, bash and PowerShell added.
+- `windows`: started from `wsl`; Windows only.
+
+Changes for `master` usually suit `chromeos` too. For any other pair, port the change by hand or cherry-pick it; merging would bring in files and paths meant for another platform. Each branch has its own `CLAUDE.md`: keep the current branch's version if they conflict.
 
 ## Edits are live
 
