@@ -35,7 +35,6 @@ There is no install script, and the repo doesn't record where files are linked. 
 - **Environment variables:** session-wide ones go in `environment.d/`, where the number prefix sets the order. `EDITOR` and `PAGER` are also set in `fish/config.fish` and `pam_environment`, so change them in all three.
 - **fish:** `fish/fish_plugins` lists the plugins, which are managed with fisher. Most of `fish/functions`, `fish/completions` and `fish/conf.d` is installed plugin code: update it with `fisher update`, don't edit it. Hand-written files include `conf.d/aliases.fish`, `conf.d/greeting.fish` and `conf.d/oh-my-posh.fish`. The prompt uses `~/.config/oh-my-posh/default.omp.json`, which isn't in this repo.
 - **Neovim:** `nvim/init.vim` loads `ui.vim`, `mappings.vim`, `autocmd.vim` and `plugins.vim`. `nvim/autoload/plug.vim` is vim-plug itself; don't edit it.
-- **systemd:** `battery-monitor.service` runs `~/.bin/battery_notifier.sh`, which isn't in this repo.
 
 ## Checks
 
@@ -44,7 +43,7 @@ There is no test suite. Run the check that matches what you changed:
 ```sh
 printf '%s\n' fish/config.fish fish/conf.d/*.fish | xargs -n1 fish --no-execute
 printf '%s\n' bin/gpu_run.sh bin/mcwrapper xinitrc | xargs -n1 sh -n
-systemd-analyze --user verify systemd/*.service systemd/*.timer
+systemd-analyze --user verify systemd/*.service
 sudo nft --check --file nftables.conf
 git config --file gitconfig --list
 ```
