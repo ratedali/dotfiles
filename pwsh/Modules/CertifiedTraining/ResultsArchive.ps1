@@ -4,7 +4,7 @@ function Copy-ResultsArchive {
     [Parameter(ValueFromPipeline,
       ValueFromPipelineByPropertyName)]
     [ValidateNotNullOrWhiteSpace()]
-    [string[]]$Path = "results.tar",
+    [string[]]$Path = "results.tar.gz",
 
     [ValidateScript({
         if (!(Test-Path -Path $_ -PathType Container)) {

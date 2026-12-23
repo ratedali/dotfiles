@@ -1,6 +1,0 @@
-[user]
-	email = Ali.Ahmed@aws-institut.de
-	name = Ali Ahmed
-	signingkey = 11b60a9c
-[commit]
-	gpgsign = true

@@ -1,26 +1,12 @@
 [core]
 	autocrlf = input
-	editor = \"C:/Program Files/GitExtensions/GitExtensions.exe\" fileeditor
-[i18n]
-	filesEncoding = utf-8
-[init]
-	defaultBranch = main
-[status]
-	submoduleSummary = true
-[fetch]
-	prune = true
-[pull]
-	rebase = true
-[diff]
-	guitool = code
-	submodule = log
-[merge]
-	tool = code
-	guitool = code
-[rebase]
-	autoStash = true
-	autosquash = true
-	updateRefs = false
+	editor = \"C:/Users/rated/AppData/Local/Programs/Microsoft VS Code/code.exe\" --wait
+	excludesFile = C:\\Users\\rated\\.config\\git\\ignore
+[user]
+	email = rated.ali.7@gmail.com
+	name = Ali Salaheldin
+	signingKey = 040138FD
+	github = ratedali
 [alias]
 	a = add
 	br = branch
@@ -36,8 +22,36 @@
 	cane = commit --amend --no-edit
 	pr = push --rebase
 	pf = push --force-with-lease
+[i18n]
+	filesEncoding = utf-8
+[init]
+	defaultBranch = main
+[status]
+	submoduleSummary = true
+[commit]
+	gpgSign = true
+[fetch]
+	prune = true
+[push]
+	autoSetupRemote = true
+[pull]
+	rebase = true
+[diff]
+	guitool = code
+	submodule = log
+[merge]
+	tool = code
+	guitool = code
+[rebase]
+	autoStash = true
+	autosquash = true
+	updateRefs = false
+[credential "https://git.overleaf.com"]
+	provider = generic
+[credential]
+	helper = manager
 [gpg]
-	program = C:/Program Files (x86)/GnuPG/bin/gpg.exe
+	program = C:/Program Files/GnuPG/bin/gpg.exe
 [gpg "ssh"]
 	program = ssh-keygen
 	allowedSignersFile = 
@@ -49,8 +63,6 @@
 [mergetool "code"]
 	path = C:/Users/rated/AppData/Local/Programs/Microsoft VS Code/Code.exe
 	cmd = \"C:/Users/rated/AppData/Local/Programs/Microsoft VS Code/Code.exe\" --new-window --wait --merge \"$REMOTE\" \"$LOCAL\" \"$BASE\" \"$MERGED\"
-[IncludeIf "gitdir:~/source/AWSi/"]
-	path = .gitconfig-awsi
 [IncludeIf "gitdir:~/source/Personal/"]
 	path = .gitconfig-personal
 [IncludeIf "gitdir:~/source/UdS/"]
