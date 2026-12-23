@@ -1,1 +1,1 @@
-Import-Module -Name Terminal-Icons
+Register-IdleStartup { Import-Module -Name Terminal-Icons -Global -ErrorAction Stop }
