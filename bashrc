@@ -117,7 +117,7 @@ if ! shopt -oq posix; then
 fi
 
 if [ -d ~/.local/bin ]; then
-  export PATH="$HOME/.local/.bin:$PATH"
+  export PATH="$HOME/.local/bin:$PATH"
 fi
 
 export NVM_DIR="$HOME/.nvm"
